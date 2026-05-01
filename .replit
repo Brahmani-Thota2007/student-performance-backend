@@ -1,0 +1,1 @@
+run = "mvn clean package -DskipTests && java -Dserver.port=8000 -jar target/student-performance-1.0.0.jar"
